@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Messenger Repeater",
+  "version": "1.0.0",
+  "description": "Lặp lại tin nhắn có kiểm soát trong một cuộc trò chuyện Messenger do bạn chọn.",
+  "permissions": ["storage"],
+  "action": { "default_popup": "popup.html", "default_title": "Messenger Repeater" },
+  "content_scripts": [{
+    "matches": ["https://www.messenger.com/*", "https://www.facebook.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }]
+}

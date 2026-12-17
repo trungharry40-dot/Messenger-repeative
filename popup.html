@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>Messenger Repeater</h1>
+  <label>Nội dung tin nhắn<textarea id="message" rows="3" maxlength="500"></textarea></label>
+  <div class="row">
+    <label>Cách nhau (giây)<input id="interval" type="number" min="30" max="3600" value="60"></label>
+    <label>Số lần (≤ 20)<input id="count" type="number" min="1" max="20" value="5"></label>
+  </div>
+  <label>Tự dừng sau (phút, 0 = không đặt)<input id="minutes" type="number" min="0" max="240" value="0"></label>
+
+  <div id="confirm" hidden>
+    <p id="confirmText"></p>
+    <div class="row"><button id="yes" class="primary">Xác nhận gửi</button><button id="no">Hủy</button></div>
+  </div>
+  <div class="row">
+    <button id="start" class="primary">Bắt đầu</button>
+    <button id="pause">Tạm dừng</button>
+    <button id="stop">Dừng</button>
+  </div>
+  <p id="status" role="status">Đang kết nối…</p>
+  <p id="error" role="alert"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
